@@ -18,4 +18,3 @@ def check_parenthesis(expression):
 
 status = check_parenthesis(expression)
 print(status)
-                
