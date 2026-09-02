@@ -38,3 +38,10 @@ def postorder_traversal(root):
     print(root.data)
 print("Postorder Traversal of the tree is:")
 postorder_traversal(root)        
+
+def total_nodes(root):
+    if root == None:
+        return 0
+    else:
+        return 1 + total_nodes(root.left) + total_nodes(root.right)
+print("Total number of nodes in the tree is:", total_nodes(root))
